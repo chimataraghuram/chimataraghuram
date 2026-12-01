@@ -541,27 +541,27 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><code>docs(release): prepare public release docs, policies...</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/Nov_29-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Nov 29" /></td>
+      <td><b>Opened PR #38</b> ❯ PR #38</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_1-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 1" /></td>
     </tr>
     <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
-      <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
-      <td><code>Merge pull request #1 from chimataraghuram/chimatara...</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/Nov_28-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Nov 28" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Created-0EA5E9?style=flat-square&logo=sparkles&logoColor=white" height="20" alt="Created" /></td>
-      <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
-      <td><b>Created new branch</b></td>
-      <td align="center"><img src="https://img.shields.io/badge/Nov_28-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Nov 28" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
+      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
+      <td><b>Merged PR #37</b> ❯ PR #37</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_1-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 1" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
       <td><b>Merged PR #36</b> ❯ PR #36</td>
+      <td align="center"><img src="https://img.shields.io/badge/Nov_30-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Nov 30" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
+      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
+      <td><code>Merge pull request #35 from chimataraghuram/chimatar...</code></td>
       <td align="center"><img src="https://img.shields.io/badge/Nov_30-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Nov 30" /></td>
     </tr>
     <tr>
