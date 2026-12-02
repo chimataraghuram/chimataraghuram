@@ -543,7 +543,25 @@
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><b>Opened PR #38</b> ❯ PR #38</td>
+      <td><b>Merged PR #40</b> ❯ PR #40</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_2-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 2" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
+      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
+      <td><code>ui: show GitHub connection status and errors inline ...</code></td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_1-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 1" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
+      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
+      <td><b>Merged PR #39</b> ❯ PR #39</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_1-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 1" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
+      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
+      <td><b>Merged PR #38</b> ❯ PR #38</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_1-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 1" /></td>
     </tr>
     <tr>
@@ -551,24 +569,6 @@
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
       <td><b>Merged PR #37</b> ❯ PR #37</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_1-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 1" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
-      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><b>Merged PR #36</b> ❯ PR #36</td>
-      <td align="center"><img src="https://img.shields.io/badge/Nov_30-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Nov 30" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
-      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><code>Merge pull request #35 from chimataraghuram/chimatar...</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/Nov_30-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Nov 30" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
-      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><b>Merged PR #35</b> ❯ PR #35</td>
-      <td align="center"><img src="https://img.shields.io/badge/Nov_30-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Nov 30" /></td>
     </tr>
     <tr>
       <td colspan="4" height="1" style="padding:0; margin:0; border:none; line-height:1px; background:transparent;"><img src="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/transparent_spacer.png" width="900" height="1" style="display:block; border:none; opacity:0; height:1px;" alt="" /></td>
