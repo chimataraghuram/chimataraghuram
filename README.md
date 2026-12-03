@@ -541,6 +541,12 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Starred-E3B341?style=flat-square&logo=star&logoColor=white" height="20" alt="Starred" /></td>
+      <td><a href="https://github.com/artcraft-android/capcraft-android"><b><code>artcraft-android/capcraft-android</code></b></a></td>
+      <td><b>Starred repository</b></td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_2-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 2" /></td>
+    </tr>
+    <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
       <td><b>Merged PR #40</b> ❯ PR #40</td>
@@ -549,8 +555,8 @@
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><code>ui: show GitHub connection status and errors inline ...</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_1-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 1" /></td>
+      <td><code>docs(readme): mention 1-click Connect with GitHub De...</code></td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_2-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 2" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
@@ -562,12 +568,6 @@
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
       <td><b>Merged PR #38</b> ❯ PR #38</td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_1-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 1" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
-      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><b>Merged PR #37</b> ❯ PR #37</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_1-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 1" /></td>
     </tr>
     <tr>
