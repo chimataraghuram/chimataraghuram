@@ -44,9 +44,22 @@ jobs:
         run: |
           python generate_pokemon_contribution.py
 
+      - name: Bump cache-buster in README
+        run: |
+          python -c "
+          import re, datetime
+          today = datetime.datetime.utcnow().strftime('%Y-%m-%d')
+          with open('README.md', 'r', encoding='utf-8') as f:
+              text = f.read()
+          updated = re.sub(r'(pokemon_contribution_battle\.svg\?v=)[^\"\s>]+', rf'\g<1>{today}', text)
+          if updated != text:
+              with open('README.md', 'w', encoding='utf-8') as f:
+                  f.write(updated)
+          "
+
       - name: Commit and push changes directly to main
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "docs: auto-update pokemon contribution battle [skip ci]"
           branch: main
-          file_pattern: "images/pokemon_contribution_battle.svg"
+          file_pattern: "images/pokemon_contribution_battle.svg README.md"
