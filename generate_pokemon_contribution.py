@@ -1167,6 +1167,7 @@ def build_svg(grid):
 
         lines.append(f'  </g>')
         last_tx2 = tx2
+        last_sp_id = sp_id
 
     # ═════════════════════════════════════════════════════════════════════
     # FINAL POKÉBALL RECALL SEQUENCE (T_RECALL_START -> TOTAL_DUR)
@@ -1176,6 +1177,13 @@ def build_svg(grid):
     lines.append(f'  <g id="pokeball_recall" opacity="0">')
     lines.append(f'    <animate attributeName="opacity" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" calcMode="discrete" '
                  f'values="0; 1; 0" keyTimes="0; {kp_r(T_RECALL_START)}; 0.9999" />')
+    # Keep final Pokémon visible until the red beam hits it (0.55s), then fade out as it's recalled (0.80s)
+    if last_sp_id:
+        lines.append(f'    <g transform="translate({last_tx2 - SPRITE_SIZE//2}, {BOTTOM_Y - SPRITE_SIZE//2})" opacity="1">')
+        lines.append(f'      <animate attributeName="opacity" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" '
+                     f'values="1; 1; 0; 0" keyTimes="0; {kp_r(T_RECALL_START + 0.55)}; {kp_r(T_RECALL_START + 0.80)}; 1"/>')
+        lines.append(f'      <use href="#{last_sp_id}" x="0" y="0" />')
+        lines.append(f'    </g>')
     # Red recall laser line from Trainer Raghu Pokéball (32, 184) to last Pokémon
     lines.append(f'    <line x1="32" y1="184" x2="32" y2="184" stroke="#FF2A55" stroke-width="5" stroke-linecap="round" opacity="0">')
     lines.append(f'      <animate attributeName="x2" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" '

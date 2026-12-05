@@ -7776,6 +7776,10 @@
   <!-- Final Pokéball Recall Sequence (122.4s - 124.0s) -->
   <g id="pokeball_recall" opacity="0">
     <animate attributeName="opacity" dur="124.0s" repeatCount="indefinite" calcMode="discrete" values="0; 1; 0" keyTimes="0; 0.98710; 0.9999" />
+    <g transform="translate(566, 157)" opacity="1">
+      <animate attributeName="opacity" dur="124.0s" repeatCount="indefinite" values="1; 1; 0; 0" keyTimes="0; 0.99153; 0.99355; 1"/>
+      <use href="#sp_garchomp" x="0" y="0" />
+    </g>
     <line x1="32" y1="184" x2="32" y2="184" stroke="#FF2A55" stroke-width="5" stroke-linecap="round" opacity="0">
       <animate attributeName="x2" dur="124.0s" repeatCount="indefinite" values="32; 32; 227; 227; 32; 32" keyTimes="0; 0.98831; 0.99073; 0.99395; 0.99637; 1"/>
       <animate attributeName="y2" dur="124.0s" repeatCount="indefinite" values="184; 184; 182; 182; 184; 184" keyTimes="0; 0.98831; 0.99073; 0.99395; 0.99637; 1"/>
