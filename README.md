@@ -460,31 +460,31 @@
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
-      <td><b>Merged PR #15</b> ❯ PR #15</td>
+      <td><b>Merged PR #35</b> ❯ PR #35</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_5-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 5" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
+      <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
+      <td><code>Merge pull request #34 from chimataraghuram/feat/syn...</code></td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_5-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 5" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
-      <td><b>Merged PR #14</b> ❯ PR #14</td>
+      <td><b>Merged PR #34</b> ❯ PR #34</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_5-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 5" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
-      <td><b>Merged PR #13</b> ❯ PR #13</td>
+      <td><b>Merged PR #33</b> ❯ PR #33</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_5-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 5" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
-      <td><b>Merged PR #12</b> ❯ PR #12</td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_5-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 5" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
-      <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
-      <td><b>Merged PR #11</b> ❯ PR #11</td>
+      <td><b>Merged PR #32</b> ❯ PR #32</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_5-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 5" /></td>
     </tr>
     <tr>
