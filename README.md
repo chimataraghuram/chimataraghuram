@@ -458,34 +458,34 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Starred-E3B341?style=flat-square&logo=star&logoColor=white" height="20" alt="Starred" /></td>
-      <td><a href="https://github.com/ANDROIDHASSAN/ANDROIDHASSAN"><b><code>ANDROIDHASSAN/ANDROIDHASSAN</code></b></a></td>
-      <td><b>Starred repository</b></td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_3-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 3" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
-      <td><a href="https://github.com/chimataraghuram/chimataraghuram"><b><code>chimataraghuram/chimataraghuram</code></b></a></td>
-      <td><code>fix(workflow): auto-bump pokemon contribution battle...</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_3-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 3" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Starred-E3B341?style=flat-square&logo=star&logoColor=white" height="20" alt="Starred" /></td>
-      <td><a href="https://github.com/bearcraft-studios/capcraft-android"><b><code>bearcraft-studios/capcraft-android</code></b></a></td>
-      <td><b>Starred repository</b></td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_2-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 2" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
-      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><code>Merge pull request #40 from chimataraghuram/chimatar...</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_2-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 2" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
+      <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
+      <td><b>Merged PR #15</b> ❯ PR #15</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_5-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 5" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
-      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><b>Merged PR #40</b> ❯ PR #40</td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_2-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 2" /></td>
+      <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
+      <td><b>Merged PR #14</b> ❯ PR #14</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_5-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 5" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
+      <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
+      <td><b>Merged PR #13</b> ❯ PR #13</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_5-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 5" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
+      <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
+      <td><b>Merged PR #12</b> ❯ PR #12</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_5-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 5" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
+      <td><a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack"><b><code>chimataraghuram/GitHub-Student-Developer-Pack</code></b></a></td>
+      <td><b>Merged PR #11</b> ❯ PR #11</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_5-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 5" /></td>
     </tr>
     <tr>
       <td colspan="4" height="1" style="padding:0; margin:0; border:none; line-height:1px; background:transparent;"><img src="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/transparent_spacer.png" width="900" height="1" style="display:block; border:none; opacity:0; height:1px;" alt="" /></td>
