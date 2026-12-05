@@ -104,7 +104,9 @@ LEVEL_COLORS = {
 PIKA_DUR    = 4.8   # Extended slow entrance and showcase for Pikachu
 TURN_DUR    = 2.4   # Exactly 2.4 seconds per other Pokemon
 ROSTER_LEN  = 50    # Exactly 50 Pokemon
-TOTAL_DUR   = PIKA_DUR + (ROSTER_LEN - 1) * TURN_DUR  # 122.4 seconds total circular loop
+RECALL_DUR  = 1.6   # Pokeball recall sequence after all contributions are cleared
+TOTAL_DUR   = PIKA_DUR + (ROSTER_LEN - 1) * TURN_DUR + RECALL_DUR  # 124.0s total circular loop
+T_RECALL_START = TOTAL_DUR - RECALL_DUR
 
 def ensure_sprite(name, pid):
     os.makedirs(SPRITE_DIR, exist_ok=True)
@@ -414,8 +416,8 @@ def render_comic_bubble_total(text, x, y, bg_color="#FFE135", text_color="#00000
       <text x="0" y="4" fill="{text_color}" font-size="9px" font-weight="900" font-family="'Impact', 'Arial Black', monospace" text-anchor="middle" letter-spacing="0.5">{text}</text>
     </g>'''
 
-def render_trainer_cameo(total_dur):
-    kp = lambda t_sec: f"{round(t_sec / total_dur, 5):.5f}"
+def render_trainer_cameo(total_dur, t_recall_start):
+    kp = lambda t_sec: f"{min(0.9999, max(0.0, round(t_sec / total_dur, 5))):.5f}"
     return f'''  <!-- Feature 4: Heroic 16-bit Pixel Trainer Avatar Cameo (RAGHU) -->
   <g id="trainer_cameo">
     <!-- Glowing Holo-Platform beneath feet -->
@@ -483,17 +485,17 @@ def render_trainer_cameo(total_dur):
       <rect x="7.5" y="180.5" width="3" height="8.5" rx="1.2" fill="#ef4444"/>
       <rect x="7.5" y="187.5" width="3" height="2.5" rx="1" fill="#f5cba7"/>
 
-      <!-- Right Arm (Animated Throwing Arm & Battle Commander Stance) -->
+      <!-- Right Arm (Animated Throwing Arm & Battle Commander Stance + Recall) -->
       <g>
         <animateTransform attributeName="transform" type="rotate" dur="{total_dur:.1f}s" repeatCount="indefinite"
-          values="0, 20, 182; -42, 20, 182; 38, 20, 182; 15, 20, 182; 15, 20, 182; 0, 20, 182"
-          keyTimes="0; {kp(0.35)}; {kp(0.68)}; {kp(0.95)}; {kp(4.50)}; 1"/>
+          values="0, 20, 182; -42, 20, 182; 38, 20, 182; 15, 20, 182; 15, 20, 182; -35, 20, 182; -35, 20, 182; 0, 20, 182"
+          keyTimes="0; {kp(0.35)}; {kp(0.68)}; {kp(0.95)}; {kp(t_recall_start)}; {kp(t_recall_start + 0.25)}; {kp(total_dur - 0.25)}; 1"/>
         <rect x="21" y="180.5" width="3" height="8.5" rx="1.2" fill="#ef4444"/>
         <rect x="21" y="187.5" width="3" height="2.5" rx="1" fill="#f5cba7"/>
-        <!-- Pokéball held in hand during wind-up (visible 0.0s to 0.40s) -->
+        <!-- Pokéball held in hand during wind-up (0.0s-0.40s) and after recall (t_recall_start+0.90s-end) -->
         <g opacity="1">
           <animate attributeName="opacity" dur="{total_dur:.1f}s" repeatCount="indefinite"
-            values="1; 1; 0; 0; 0; 1" keyTimes="0; {kp(0.38)}; {kp(0.42)}; 0.9997; 0.9999; 1"/>
+            values="1; 1; 0; 0; 1; 1" keyTimes="0; {kp(0.38)}; {kp(0.42)}; {kp(t_recall_start + 0.88)}; {kp(t_recall_start + 0.94)}; 1"/>
           <circle cx="22.5" cy="191" r="2.8" fill="#ffffff"/>
           <path d="M19.7,191 A2.8,2.8 0 0,1 25.3,191 Z" fill="#ef4444"/>
           <line x1="19.7" y1="191" x2="25.3" y2="191" stroke="#0f172a" stroke-width="0.8"/>
@@ -509,6 +511,15 @@ def render_trainer_cameo(total_dur):
       <rect x="4" y="144" width="66" height="15" rx="3" fill="#FFE135" stroke="#000000" stroke-width="1.2"/>
       <polygon points="16,159 20,159 14,164" fill="#FFE135"/>
       <text x="37" y="155" font-size="7.5px" font-weight="900" font-family="monospace" fill="#000000" text-anchor="middle">PIKACHU, GO! ⚡</text>
+    </g>
+
+    <!-- Comic Callout Bubble: 'RETURN!' during Pokéball Recall -->
+    <g opacity="0">
+      <animate attributeName="opacity" dur="{total_dur:.1f}s" repeatCount="indefinite"
+        values="0; 0; 1; 1; 0; 0" keyTimes="0; {kp(t_recall_start + 0.05)}; {kp(t_recall_start + 0.15)}; {kp(t_recall_start + 1.05)}; {kp(t_recall_start + 1.20)}; 1"/>
+      <rect x="4" y="144" width="52" height="15" rx="3" fill="#FF2A55" stroke="#000000" stroke-width="1.2"/>
+      <polygon points="16,159 20,159 14,164" fill="#FF2A55"/>
+      <text x="30" y="155" font-size="7.5px" font-weight="900" font-family="monospace" fill="#FFFFFF" text-anchor="middle">RETURN!</text>
     </g>
 
     <!-- Trainer Nameplate Badge -->
@@ -848,7 +859,7 @@ def build_svg(grid):
         lines.append(f'  <text x="{mx}" y="34" class="month-label">{m}</text>')
 
     # Feature 4: Trainer Cameo (Chimata Raghuram)
-    lines.append(render_trainer_cameo(TOTAL_DUR))
+    lines.append(render_trainer_cameo(TOTAL_DUR, T_RECALL_START))
 
     # Feature 5: Critical Hit Arena Screen Shake Wrapper
     lines.append(render_screen_shake_open(TOTAL_DUR))
@@ -1155,6 +1166,45 @@ def build_svg(grid):
         lines.append(f'    </g>')
 
         lines.append(f'  </g>')
+        last_tx2 = tx2
+
+    # ═════════════════════════════════════════════════════════════════════
+    # FINAL POKÉBALL RECALL SEQUENCE (T_RECALL_START -> TOTAL_DUR)
+    # ═════════════════════════════════════════════════════════════════════
+    kp_r = lambda t_sec: f"{min(0.9999, max(0.0, round(t_sec / TOTAL_DUR, 5))):.5f}"
+    lines.append(f'\n  <!-- Final Pokéball Recall Sequence ({T_RECALL_START:.1f}s - {TOTAL_DUR:.1f}s) -->')
+    lines.append(f'  <g id="pokeball_recall" opacity="0">')
+    lines.append(f'    <animate attributeName="opacity" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" calcMode="discrete" '
+                 f'values="0; 1; 0" keyTimes="0; {kp_r(T_RECALL_START)}; 0.9999" />')
+    # Red recall laser line from Trainer Raghu Pokéball (32, 184) to last Pokémon
+    lines.append(f'    <line x1="32" y1="184" x2="32" y2="184" stroke="#FF2A55" stroke-width="5" stroke-linecap="round" opacity="0">')
+    lines.append(f'      <animate attributeName="x2" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" '
+                 f'values="32; 32; {last_tx2}; {last_tx2}; 32; 32" keyTimes="0; {kp_r(T_RECALL_START + 0.15)}; {kp_r(T_RECALL_START + 0.45)}; {kp_r(T_RECALL_START + 0.85)}; {kp_r(T_RECALL_START + 1.15)}; 1"/>')
+    lines.append(f'      <animate attributeName="y2" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" '
+                 f'values="184; 184; {BOTTOM_Y}; {BOTTOM_Y}; 184; 184" keyTimes="0; {kp_r(T_RECALL_START + 0.15)}; {kp_r(T_RECALL_START + 0.45)}; {kp_r(T_RECALL_START + 0.85)}; {kp_r(T_RECALL_START + 1.15)}; 1"/>')
+    lines.append(f'      <animate attributeName="opacity" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" '
+                 f'values="0; 0; 0.95; 0.95; 0; 0" keyTimes="0; {kp_r(T_RECALL_START + 0.12)}; {kp_r(T_RECALL_START + 0.20)}; {kp_r(T_RECALL_START + 1.05)}; {kp_r(T_RECALL_START + 1.20)}; 1"/>')
+    lines.append(f'    </line>')
+    lines.append(f'    <line x1="32" y1="184" x2="32" y2="184" stroke="#FF99AC" stroke-width="2" stroke-linecap="round" opacity="0">')
+    lines.append(f'      <animate attributeName="x2" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" '
+                 f'values="32; 32; {last_tx2}; {last_tx2}; 32; 32" keyTimes="0; {kp_r(T_RECALL_START + 0.15)}; {kp_r(T_RECALL_START + 0.45)}; {kp_r(T_RECALL_START + 0.85)}; {kp_r(T_RECALL_START + 1.15)}; 1"/>')
+    lines.append(f'      <animate attributeName="y2" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" '
+                 f'values="184; 184; {BOTTOM_Y}; {BOTTOM_Y}; 184; 184" keyTimes="0; {kp_r(T_RECALL_START + 0.15)}; {kp_r(T_RECALL_START + 0.45)}; {kp_r(T_RECALL_START + 0.85)}; {kp_r(T_RECALL_START + 1.15)}; 1"/>')
+    lines.append(f'      <animate attributeName="opacity" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" '
+                 f'values="0; 0; 1; 1; 0; 0" keyTimes="0; {kp_r(T_RECALL_START + 0.12)}; {kp_r(T_RECALL_START + 0.20)}; {kp_r(T_RECALL_START + 1.05)}; {kp_r(T_RECALL_START + 1.20)}; 1"/>')
+    lines.append(f'    </line>')
+    # Energy flash at Pokémon position when recalled
+    lines.append(f'    <circle cx="{last_tx2}" cy="{BOTTOM_Y}" r="0" fill="#FF2A55" opacity="0">')
+    lines.append(f'      <animate attributeName="r" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" '
+                 f'values="0; 0; 26; 6; 0" keyTimes="0; {kp_r(T_RECALL_START + 0.40)}; {kp_r(T_RECALL_START + 0.55)}; {kp_r(T_RECALL_START + 0.85)}; 1"/>')
+    lines.append(f'      <animate attributeName="opacity" dur="{TOTAL_DUR:.1f}s" repeatCount="indefinite" '
+                 f'values="0; 0; 0.9; 0; 0" keyTimes="0; {kp_r(T_RECALL_START + 0.40)}; {kp_r(T_RECALL_START + 0.55)}; {kp_r(T_RECALL_START + 0.85)}; 1"/>')
+    lines.append(f'    </circle>')
+    # HUD message during recall
+    lines.append(f'    <text x="{GRID_LEFT}" y="230" class="hud-title">TRAINER RAGHU</text>')
+    lines.append(f'    <text x="{GRID_LEFT + 120}" y="230" class="hud-move" fill="#FF2A55">❯ POKÉMON RETURNED!</text>')
+    lines.append(f'    <text x="{GRID_LEFT + 310}" y="230" class="hud-sub">ALL CONTRIBUTIONS CLEARED ❯ RESTARTING BATTLE...</text>')
+    lines.append(f'  </g>')
 
     lines.append('  </g> <!-- end arena_shake -->')
     lines.append('</svg>')
