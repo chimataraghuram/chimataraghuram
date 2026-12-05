@@ -224,6 +224,23 @@
 
 [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-TECHBOY--STORE.VERCEL.APP-22c55e?style=for-the-badge&logo=link&logoColor=white)](https://techboy-store.vercel.app/) [![GitHub Repo](https://img.shields.io/badge/GITHUB_REPO-TECHBOY--STORE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chimataraghuram/TECHBOY-STORE)
 
+<hr>
+
+### 🎓 [ExamMonitor AI — Smart Examination Monitoring Platform](https://github.com/chimataraghuram/Development-of-Smart-Examination-Monitoring-platform-with-Integrity-Analysis-Reporting-System) ![Active](https://img.shields.io/badge/Status-🔵%20Active-0ea5e9?style=flat-square) ![Infosys Springboard](https://img.shields.io/badge/Infosys_Springboard-Internship_7.0-007CC3?style=flat-square)
+<a href="https://lnkd.in/p/g2NGCB-R"><img src="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/exam_monitor_demo.png" alt="ExamMonitor AI Demo Walkthrough" width="900" height="400"/></a>
+**AI-Powered Online Examination Monitoring & Integrity Analysis Reporting System 🛡️**
+*Built as a team project for the **Infosys Springboard Virtual Internship 7.0** under the mentorship of Subramaniam Sir.*
+<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
+- **Computer Vision Invigilation**: Real-time candidate monitoring with active face detection, multi-face presence alerts, and absence tracking.
+- **Browser Focus & Tab Integrity**: Tracks browser focus loss, tab-switching events, and unauthorized window navigation.
+- **Automated Integrity Scoring**: Generates dynamic honesty scores and violation logs based on suspicious event metrics.
+- **Context-Aware AI Assistants**: Integrated Candidate AI and Admin AI powered by LangChain and Google Gemini for real-time exam assistance.
+- **Centralized Admin Dashboard**: Live multi-candidate session monitoring, violation heatmaps, action center alerts, and audit histories.
+- **Automated Reporting Suite**: Exports comprehensive integrity summaries, incident timelines, and downloadable verification reports.
+
+[![Demo Video](https://img.shields.io/badge/DEMO_VIDEO-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://lnkd.in/p/g2NGCB-R) [![GitHub Repo](https://img.shields.io/badge/GITHUB_REPO-EXAMMONITOR--AI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chimataraghuram/Development-of-Smart-Examination-Monitoring-platform-with-Integrity-Analysis-Reporting-System)
+
 <br/>
 
 <div align="center">
@@ -233,6 +250,14 @@
 <div align="center">
 <img src="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/section_other_projects.svg?v=20261026" width="850" alt="OTHER PROJECTS" /><br/>
 </div>
+
+<div align="center">
+<details>
+<summary>
+  <b>Show More Projects</b>
+</summary>
+<br/>
+<div align="left">
 
 ### 🤖 [TECHBOY-AI](https://github.com/chimataraghuram/TECHBOY-AI) ![Live](https://img.shields.io/badge/Status-🟢%20Live-22c55e?style=flat-square)
 [![Techboy AI Screenshot](https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/techboy_ai.png)](https://chimataraghuram.github.io/TECHBOY-AI/)
@@ -266,31 +291,6 @@
 [![Deployment Video](https://img.shields.io/badge/DEPLOYMENT_VIDEO-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/posts/chimataraghuram_aws-ec2-ubuntu-ugcPost-7342919873024401408-oiGl/) [![GitHub Repo](https://img.shields.io/badge/GITHUB_REPO-AWS--EC2--DEPLOYMENT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chimataraghuram/AWS-EC2-Website-Deployment-Using-Ubuntu-Apache2)
 
 <hr>
-
-### 🎓 [ExamMonitor AI — Smart Examination Monitoring Platform](https://github.com/chimataraghuram/Development-of-Smart-Examination-Monitoring-platform-with-Integrity-Analysis-Reporting-System) ![Active](https://img.shields.io/badge/Status-🔵%20Active-0ea5e9?style=flat-square) ![Infosys Springboard](https://img.shields.io/badge/Infosys_Springboard-Internship_7.0-007CC3?style=flat-square)
-<a href="https://lnkd.in/p/g2NGCB-R"><img src="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/exam_monitor_demo.png" alt="ExamMonitor AI Demo Walkthrough" width="900" height="400"/></a>
-**AI-Powered Online Examination Monitoring & Integrity Analysis Reporting System 🛡️**
-*Built as a team project for the **Infosys Springboard Virtual Internship 7.0** under the mentorship of Subramaniam Sir.*
-<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
-- **Computer Vision Invigilation**: Real-time candidate monitoring with active face detection, multi-face presence alerts, and absence tracking.
-- **Browser Focus & Tab Integrity**: Tracks browser focus loss, tab-switching events, and unauthorized window navigation.
-- **Automated Integrity Scoring**: Generates dynamic honesty scores and violation logs based on suspicious event metrics.
-- **Context-Aware AI Assistants**: Integrated Candidate AI and Admin AI powered by LangChain and Google Gemini for real-time exam assistance.
-- **Centralized Admin Dashboard**: Live multi-candidate session monitoring, violation heatmaps, action center alerts, and audit histories.
-- **Automated Reporting Suite**: Exports comprehensive integrity summaries, incident timelines, and downloadable verification reports.
-
-[![Demo Video](https://img.shields.io/badge/DEMO_VIDEO-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://lnkd.in/p/g2NGCB-R) [![GitHub Repo](https://img.shields.io/badge/GITHUB_REPO-EXAMMONITOR--AI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chimataraghuram/Development-of-Smart-Examination-Monitoring-platform-with-Integrity-Analysis-Reporting-System)
-
-<hr>
-
-<div align="center">
-<details>
-<summary>
-  <b>Show More Projects</b>
-</summary>
-<br/>
-<div align="left">
 
 ### 🤖 [AI Image Generation Bot](https://github.com/chimataraghuram/ai-image-generation-bot-n8n) ![Active](https://img.shields.io/badge/Status-🔵%20Active-0ea5e9?style=flat-square)
 [![AI Image Generation Bot Screenshot](https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/AI%20Image%20Generation%20Bot%20using%20N8N.png)](https://lnkd.in/p/d8m5UHW6)
