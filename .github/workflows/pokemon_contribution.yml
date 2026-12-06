@@ -2,7 +2,7 @@ name: Pokémon Contribution Battle
 
 on:
   schedule:
-    - cron: '0 1 * * *'   # Daily at 01:00 UTC (after GitHub updates contribution data)
+    - cron: '0 */6 * * *' # Every 6 hours
   workflow_dispatch:        # Allow manual runs
   push:
     branches:
@@ -48,7 +48,7 @@ jobs:
         run: |
           python -c "
           import re, datetime
-          today = datetime.datetime.utcnow().strftime('%Y-%m-%d')
+          today = datetime.datetime.utcnow().strftime('%Y-%m-%d_%H')
           with open('README.md', 'r', encoding='utf-8') as f:
               text = f.read()
           updated = re.sub(r'(pokemon_contribution_battle\.svg\?v=)[^\"\s>]+', rf'\g<1>{today}', text)
