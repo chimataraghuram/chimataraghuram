@@ -17,6 +17,8 @@ import json
 import base64
 import urllib.request
 import random
+import re
+from datetime import datetime, timedelta
 
 USERNAME = "chimataraghuram"
 TOKEN    = os.environ.get("GITHUB_TOKEN", "")
@@ -131,10 +133,49 @@ def ensure_sprite(name, pid):
         print(f"Error reading sprite {local_path}: {e}")
         return None
 
+def _compute_month_headers(week_dates):
+    """Return list of (week_idx, month_abbr) matching GitHub's contribution graph headers."""
+    headers = []
+    last_month = None
+    for w, dt in enumerate(week_dates):
+        if dt is None:
+            continue
+        m = dt.strftime("%b")
+        if m != last_month:
+            if w == 0 and len(week_dates) > 1 and week_dates[1] and week_dates[1].strftime("%b") != m:
+                last_month = m
+                continue
+            headers.append((w, m))
+            last_month = m
+    return headers
+
 def fetch_contributions():
+    # 1. Primary: Fetch public profile contribution calendar HTML (exact data-level 0..4 + private contribs if enabled)
+    try:
+        url = f"https://github.com/users/{USERNAME}/contributions"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        html = urllib.request.urlopen(req, timeout=20).read().decode("utf-8")
+        cells = re.findall(r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="(\d)"', html)
+        if not cells:
+            cells = [(d, l) for l, d in re.findall(r'data-level="(\d)"[^>]*data-date="(\d{4}-\d{2}-\d{2})"', html)]
+        if cells:
+            parsed = sorted((datetime.strptime(d, "%Y-%m-%d").date(), int(l)) for d, l in cells)
+            first_dt = parsed[0][0]
+            first_sunday = first_dt - timedelta(days=(first_dt.weekday() + 1) % 7)
+            grid = [[0]*7 for _ in range(53)]
+            week_dates = [first_sunday + timedelta(days=w*7) for w in range(53)]
+            for dt, lvl in parsed:
+                w = (dt - first_sunday).days // 7
+                d = (dt.weekday() + 1) % 7
+                if 0 <= w < 53 and 0 <= d < 7:
+                    grid[w][d] = lvl
+            return grid, _compute_month_headers(week_dates)
+    except Exception as e:
+        print(f"Notice: Public contributions HTML fetch failed ({e}) — trying GraphQL.")
+
     if not TOKEN:
         print("Notice: No GITHUB_TOKEN set — reading structure with sample contribution pattern.")
-        return _fallback_contributions()
+        return _fallback_contributions(), None
 
     query = """
     query($login: String!) {
@@ -143,8 +184,9 @@ def fetch_contributions():
           contributionCalendar {
             totalContributions
             weeks {
+              firstDay
               contributionDays {
-                contributionCount
+                contributionLevel
                 date
                 weekday
               }
@@ -154,6 +196,13 @@ def fetch_contributions():
       }
     }
     """
+    lvl_map = {
+        "NONE": 0,
+        "FIRST_QUARTILE": 1,
+        "SECOND_QUARTILE": 2,
+        "THIRD_QUARTILE": 3,
+        "FOURTH_QUARTILE": 4,
+    }
     payload = json.dumps({"query": query, "variables": {"login": USERNAME}}).encode()
     req = urllib.request.Request(
         "https://api.github.com/graphql",
@@ -169,25 +218,22 @@ def fetch_contributions():
             data = json.loads(resp.read())
         weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
         grid = []
-        for week in weeks:
-            days_in_week = []
+        week_dates = []
+        for week in weeks[:53]:
+            col = [0]*7
             for d in week["contributionDays"]:
-                c = d["contributionCount"]
-                if c == 0:    lvl = 0
-                elif c <= 2:  lvl = 1
-                elif c <= 5:  lvl = 2
-                elif c <= 9:  lvl = 3
-                else:         lvl = 4
-                days_in_week.append(lvl)
-            while len(days_in_week) < 7:
-                days_in_week.append(0)
-            grid.append(days_in_week)
+                wd = d.get("weekday", 0)
+                col[wd] = lvl_map.get(d.get("contributionLevel", "NONE"), 0)
+            grid.append(col)
+            fd = week.get("firstDay")
+            week_dates.append(datetime.strptime(fd, "%Y-%m-%d").date() if fd else None)
         while len(grid) < 53:
             grid.append([0]*7)
-        return grid[:53]
+            week_dates.append(None)
+        return grid[:53], _compute_month_headers(week_dates)
     except Exception as e:
         print(f"Notice: GraphQL request failed ({e}) — using fallback pattern.")
-        return _fallback_contributions()
+        return _fallback_contributions(), None
 
 def _fallback_contributions():
     rng = random.Random(20261124)
@@ -700,7 +746,7 @@ def render_screen_shake_open(total_dur):
                       values="{vals}" keyTimes="{kts}" />
 '''
 
-def build_svg(grid):
+def build_svg(grid, month_headers=None):
     rng = random.Random(20261124)
 
     first_poke = PIKACHU
@@ -852,11 +898,16 @@ def build_svg(grid):
     lines.append('  </g>\n')
 
     # Month Labels
-    month_names = ["Nov","Dec","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov"]
     lines.append('  <!-- Month Headers -->')
-    for i, m in enumerate(month_names):
-        mx = GRID_LEFT + int(i * (WEEKS * (CELL_SIZE + CELL_GAP) / 12.3))
-        lines.append(f'  <text x="{mx}" y="34" class="month-label">{m}</text>')
+    if month_headers:
+        for w_idx, m in month_headers:
+            mx = cell_x(w_idx)
+            lines.append(f'  <text x="{mx}" y="34" class="month-label">{m}</text>')
+    else:
+        month_names = ["Dec","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov"]
+        for i, m in enumerate(month_names):
+            mx = GRID_LEFT + int(i * (WEEKS * (CELL_SIZE + CELL_GAP) / 12.0))
+            lines.append(f'  <text x="{mx}" y="34" class="month-label">{m}</text>')
 
     # Feature 4: Trainer Cameo (Chimata Raghuram)
     lines.append(render_trainer_cameo(TOTAL_DUR, T_RECALL_START))
@@ -1220,10 +1271,10 @@ def build_svg(grid):
 
 def main():
     print(f"Fetching contribution data for @{USERNAME}...")
-    grid = fetch_contributions()
+    grid, month_headers = fetch_contributions()
 
     print("Building 100% Comprehensive Circular Pokémon Battle SVG...")
-    svg_content, active_count, targeted_count = build_svg(grid)
+    svg_content, active_count, targeted_count = build_svg(grid, month_headers)
 
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
