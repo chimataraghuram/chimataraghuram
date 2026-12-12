@@ -65,9 +65,9 @@
   <img src="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/section_pokemon_battle.svg?v=20261124" width="850" alt="POKÉMON CONTRIBUTION BATTLE" /><br/>
   <br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/pokemon_contribution_battle.svg?v=2026-12-11_08">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/pokemon_contribution_battle.svg?v=2026-12-11_08">
-    <img alt="Pokémon Contribution Battle" src="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/pokemon_contribution_battle.svg?v=2026-12-11_08" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/pokemon_contribution_battle.svg?v=2026-12-12_05">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/pokemon_contribution_battle.svg?v=2026-12-12_05">
+    <img alt="Pokémon Contribution Battle" src="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/pokemon_contribution_battle.svg?v=2026-12-12_05" width="100%" />
   </picture>
   <br/><br/>
 </div>
