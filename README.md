@@ -484,7 +484,7 @@
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><code>Merge pull request #151 from chimataraghuram/chimata...</code></td>
+      <td><code>Prepare Aqua v1.4.2 onboarding and seasonal fixes</code></td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_20-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 20" /></td>
     </tr>
     <tr>
