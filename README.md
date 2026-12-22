@@ -460,14 +460,20 @@
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><b>Merged PR #156</b> ❯ PR #156</td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_21-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 21" /></td>
+      <td><b>Merged PR #157</b> ❯ PR #157</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_22-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 22" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><code>Prepare Aqua v1.4.3 release metadata</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_20-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 20" /></td>
+      <td><code>Prepare Aqua v1.4.4 release</code></td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_21-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 21" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
+      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
+      <td><b>Merged PR #156</b> ❯ PR #156</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_21-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 21" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
@@ -480,12 +486,6 @@
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
       <td><b>Merged PR #154</b> ❯ PR #154</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_20-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 20" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
-      <td><a href="https://github.com/chimataraghuram/testing-for-aqua"><b><code>chimataraghuram/testing-for-aqua</code></b></a></td>
-      <td><code>docs(aqua): update coding activity heatmap</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_19-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 19" /></td>
     </tr>
     <tr>
       <td colspan="4" height="1" style="padding:0; margin:0; border:none; line-height:1px; background:transparent;"><img src="https://raw.githubusercontent.com/chimataraghuram/chimataraghuram/main/images/transparent_spacer.png" width="900" height="1" style="display:block; border:none; opacity:0; height:1px;" alt="" /></td>
