@@ -1368,8 +1368,8 @@
       <animate attributeName="fill" dur="124.0s" repeatCount="indefinite" values="#006d32; #006d32; #FFFFFF; #FF4400; #060913; #060913; #006d32" keyTimes="0; 0.09202; 0.09266; 0.09363; 0.09524; 0.999; 1" />
       <animate attributeName="opacity" dur="124.0s" repeatCount="indefinite" values="1; 1; 1; 0.15; 0.15; 1" keyTimes="0; 0.09202; 0.09266; 0.09524; 0.999; 1" />
     </rect>
-    <rect id="c_51_6" x="754" y="128" width="11" height="11" rx="2" fill="#006d32">
-      <animate attributeName="fill" dur="124.0s" repeatCount="indefinite" values="#006d32; #006d32; #FFFFFF; #00FF44; #060913; #060913; #006d32" keyTimes="0; 0.86621; 0.86685; 0.86782; 0.86944; 0.999; 1" />
+    <rect id="c_51_6" x="754" y="128" width="11" height="11" rx="2" fill="#0e4429">
+      <animate attributeName="fill" dur="124.0s" repeatCount="indefinite" values="#0e4429; #0e4429; #FFFFFF; #00FF44; #060913; #060913; #0e4429" keyTimes="0; 0.86621; 0.86685; 0.86782; 0.86944; 0.999; 1" />
       <animate attributeName="opacity" dur="124.0s" repeatCount="indefinite" values="1; 1; 1; 0.15; 0.15; 1" keyTimes="0; 0.86621; 0.86685; 0.86944; 0.999; 1" />
     </rect>
     <rect id="c_52_0" x="768" y="44" width="11" height="11" rx="2" fill="#0e4429">
