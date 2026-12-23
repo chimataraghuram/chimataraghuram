@@ -458,16 +458,16 @@
   </thead>
   <tbody>
     <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
+      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
+      <td><code>Merge pull request #157 from chimataraghuram/chimata...</code></td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_22-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 22" /></td>
+    </tr>
+    <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
       <td><b>Merged PR #157</b> ❯ PR #157</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_22-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 22" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
-      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><code>Prepare Aqua v1.4.4 release</code></td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_21-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 21" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
