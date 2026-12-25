@@ -464,15 +464,15 @@
       <td align="center"><img src="https://img.shields.io/badge/Dec_25-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 25" /></td>
     </tr>
     <tr>
-      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
       <td><a href="https://github.com/chimataraghuram/SCREENLY"><b><code>chimataraghuram/SCREENLY</code></b></a></td>
-      <td><b>Merged PR #29</b> ❯ PR #29</td>
+      <td><code>Add pin/collapse toggles and wire live mute/webcam/s...</code></td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_25-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 25" /></td>
     </tr>
     <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/SCREENLY"><b><code>chimataraghuram/SCREENLY</code></b></a></td>
-      <td><code>Replace sun-like settings icon with proper gear icon...</code></td>
+      <td><b>Merged PR #29</b> ❯ PR #29</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_25-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 25" /></td>
     </tr>
     <tr>
