@@ -460,31 +460,31 @@
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/SCREENLY"><b><code>chimataraghuram/SCREENLY</code></b></a></td>
-      <td><b>Merged PR #17</b> ❯ PR #17</td>
+      <td><b>Merged PR #30</b> ❯ PR #30</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_25-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 25" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/SCREENLY"><b><code>chimataraghuram/SCREENLY</code></b></a></td>
-      <td><b>Merged PR #16</b> ❯ PR #16</td>
+      <td><b>Merged PR #29</b> ❯ PR #29</td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_25-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 25" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
+      <td><a href="https://github.com/chimataraghuram/SCREENLY"><b><code>chimataraghuram/SCREENLY</code></b></a></td>
+      <td><code>Replace sun-like settings icon with proper gear icon...</code></td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_25-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 25" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/SCREENLY"><b><code>chimataraghuram/SCREENLY</code></b></a></td>
-      <td><b>Merged PR #15</b> ❯ PR #15</td>
+      <td><b>Merged PR #28</b> ❯ PR #28</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_25-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 25" /></td>
     </tr>
     <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/SCREENLY"><b><code>chimataraghuram/SCREENLY</code></b></a></td>
-      <td><b>Merged PR #14</b> ❯ PR #14</td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_25-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 25" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
-      <td><a href="https://github.com/chimataraghuram/SCREENLY"><b><code>chimataraghuram/SCREENLY</code></b></a></td>
-      <td><b>Merged PR #13</b> ❯ PR #13</td>
+      <td><b>Merged PR #27</b> ❯ PR #27</td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_25-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 25" /></td>
     </tr>
     <tr>
