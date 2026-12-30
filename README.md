@@ -470,6 +470,12 @@
       <td align="center"><img src="https://img.shields.io/badge/Dec_29-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 29" /></td>
     </tr>
     <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
+      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
+      <td><code>fix(ci): resolve ESLint errors and contributors work...</code></td>
+      <td align="center"><img src="https://img.shields.io/badge/Dec_29-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 29" /></td>
+    </tr>
+    <tr>
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
       <td><b>Merged PR #178</b> ❯ PR #178</td>
@@ -479,12 +485,6 @@
       <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
       <td><b>Merged PR #177</b> ❯ PR #177</td>
-      <td align="center"><img src="https://img.shields.io/badge/Dec_28-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 28" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
-      <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><code>fix(ci,ui): use esbuild API for Linux CI and refine ...</code></td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_28-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 28" /></td>
     </tr>
     <tr>
