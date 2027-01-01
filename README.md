@@ -482,9 +482,9 @@
       <td align="center"><img src="https://img.shields.io/badge/Dec_31-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 31" /></td>
     </tr>
     <tr>
-      <td align="center"><img src="https://img.shields.io/badge/PR-8957E5?style=flat-square&logo=git-pull-request&logoColor=white" height="20" alt="Pull Request" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/Pushed-238636?style=flat-square&logo=git-commit&logoColor=white" height="20" alt="Pushed" /></td>
       <td><a href="https://github.com/chimataraghuram/Aqua"><b><code>chimataraghuram/Aqua</code></b></a></td>
-      <td><b>Merged PR #186</b> ❯ PR #186</td>
+      <td><code>fix(ci): run contributor updates on allowed merged PRs</code></td>
       <td align="center"><img src="https://img.shields.io/badge/Dec_30-161b22?style=flat-square&logo=github&logoColor=38bdf8" height="20" alt="Dec 30" /></td>
     </tr>
     <tr>
